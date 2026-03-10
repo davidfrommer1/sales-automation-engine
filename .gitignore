@@ -1,0 +1,10 @@
+# Temporäre Daten
+logs/
+boards/
+failed_syncs/
+
+# Python
+__pycache__/
+
+# Secrets
+.env
